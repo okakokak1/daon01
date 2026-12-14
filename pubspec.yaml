@@ -1,0 +1,26 @@
+name: daon_crm
+description: 다온시스템 고객관리 CRM
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  intl: ^0.19.0
+  permission_handler: ^11.3.1
+  call_log: ^6.0.1
+  phone_state: ^2.1.1
+  flutter_overlay_window: ^0.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
